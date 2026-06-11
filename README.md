@@ -1,16 +1,13 @@
-## Hi there 👋
+# Muhammad Zacky Firdaus
 
-<!--
-**zplusplus0life/zplusplus0life** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering Student | Laravel Developer
 
-Here are some ideas to get you started:
+Interested in Backend Development and Full-Stack Web Development using Laravel, PHP, JavaScript, and MySQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Open to Internship, Junior Developer, Remote, and Relocation Opportunities.
+
+LinkedIn:
+https://www.linkedin.com/in/zplusplus0life
+
+Email:
+zackyfirdaus934@gmail.com
