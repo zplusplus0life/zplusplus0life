@@ -11,9 +11,9 @@
 
 I am a passionate **Computer Engineering student** with a strong interest in **Backend Development** and **Full-Stack Web Development**. I love building robust, scalable, and user-friendly web applications using modern frameworks.
 
-- 🌱 I’m currently deepening my knowledge of **Laravel** and **Microservices**.
-- 👯 I’m looking to collaborate on **Open Source Laravel/PHP projects**.
-- 💬 Ask me about **PHP, Laravel, JavaScript, MySQL, and Web Architecture**.
+-  I’m currently deepening my knowledge of **Laravel** and **Microservices**.
+-  I’m looking to collaborate on **Open Source Laravel/PHP projects**.
+-  Ask me about **PHP, Laravel, JavaScript, MySQL, and Web Architecture**.
 
 ---
 
