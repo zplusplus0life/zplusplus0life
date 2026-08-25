@@ -56,9 +56,3 @@ I am highly motivated to bring my skills in Laravel and MySQL to a dynamic team 
     Email
   </a>
 </p>
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats-bice-iota-93.vercel.app/api?username=zplusplus0life&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
